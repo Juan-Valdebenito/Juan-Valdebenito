@@ -37,8 +37,10 @@
 
 <p align="center">
   <a href="https://juan-valdebenito.github.io/Portafolio/">
-    <img src="https://img.shields.io/badge/🌐_Mi_portafolio-9B6BFF?style=for-the-badge" alt="Mi portafolio" />
+    <img src="assets/icons/portafolio.svg" width="48" alt="Mi portafolio" />
   </a>
+  <br />
+  <a href="https://juan-valdebenito.github.io/Portafolio/">Mi portafolio</a>
 </p>
 
 <br />
@@ -46,6 +48,11 @@
 <p align="center">
   <img src="assets/pandora-scenes.svg" width="100%" alt="Pandora: bosque de noche y Montañas Aleluya · Ph'ang, may your spirit go with Eywa · Oel ngati kameie, I see you" />
 </p>
+
+
+
+
+
 
 
 
