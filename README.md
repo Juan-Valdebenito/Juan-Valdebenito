@@ -36,6 +36,10 @@
 ### $\color{#58E6D9}{\textsf{Contáctame}}$
 
 <p align="center">
+  <a href="https://juan-valdebenito.github.io/Portafolio/"><b>Mi portafolio</b></a>
+</p>
+
+<p align="center">
   <a href="mailto:juanpablojavierv@gmail.com">
     <img src="https://skillicons.dev/icons?i=gmail" alt="Gmail" />
   </a>
@@ -48,6 +52,8 @@
 <p align="center">
   <img src="assets/pandora-scenes.svg" width="100%" alt="Pandora: bosque de noche y Montañas Aleluya · Ph'ang, may your spirit go with Eywa · Oel ngati kameie, I see you" />
 </p>
+
+
 
 
 
