@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=ts,js,react,py,cpp" alt="TypeScript, JavaScript, React, Python, C++" />
+    <img src="https://skillicons.dev/icons?i=ts,js,react,py,cpp,go" alt="TypeScript, JavaScript, React, Python, C++, Go" />
   </a>
 </p>
 
@@ -48,3 +48,6 @@
 <p align="center">
   <img src="assets/pandora-scenes.svg" width="100%" alt="Pandora: bosque de noche y Montañas Aleluya · Ph'ang, may your spirit go with Eywa · Oel ngati kameie, I see you" />
 </p>
+
+
+
